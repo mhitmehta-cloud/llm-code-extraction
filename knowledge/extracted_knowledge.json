@@ -1,0 +1,148 @@
+{
+  "repo": {
+    "name": "SakilaProject",
+    "url": "workdir\\SakilaProject"
+  },
+  "summary": "A project for managing films, including services for retrieving films by title, category, and actor, as well as a controller for displaying film details.",
+  "modules": [
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "summary": "Provides services for managing films.",
+      "language": "java",
+      "classes": [
+        {
+          "name": "FilmService",
+          "description": "Service for managing films.",
+          "methods": [
+            {
+              "name": "getAvailableFilms",
+              "signature": "public List<Film> getAvailableFilms()",
+              "description": "Returns a list of available films.",
+              "complexity": null,
+              "source_start_end": [
+                32,
+                33
+              ]
+            },
+            {
+              "name": "getFilmsByTitle",
+              "signature": "public List<Film> getFilmsByTitle(String title)",
+              "description": "Returns a list of films by title.",
+              "complexity": null,
+              "source_start_end": [
+                28,
+                29
+              ]
+            },
+            {
+              "name": "getFilmsByCategory",
+              "signature": "public List<Film> getFilmsByCategory(Integer id)",
+              "description": "Returns a list of films by category.",
+              "complexity": null,
+              "source_start_end": [
+                40,
+                41
+              ]
+            },
+            {
+              "name": "getAllFilms",
+              "signature": "public List<Film> getAllFilms()",
+              "description": "Returns a list of all films.",
+              "complexity": null,
+              "source_start_end": [
+                20,
+                21
+              ]
+            },
+            {
+              "name": "getFilmsByActor",
+              "signature": "public List<Film> getFilmsByActor(Integer id)",
+              "description": "Returns a list of films by actor.",
+              "complexity": null,
+              "source_start_end": [
+                44,
+                45
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "summary": "Controller for displaying film details.",
+      "language": "java",
+      "classes": [
+        {
+          "name": "FilmController",
+          "description": "Controller for displaying film details.",
+          "methods": [
+            {
+              "name": "getFilmDetails",
+              "signature": "public String getFilmDetails(ModelMap modelMap, @RequestParam(value = \"title\", defaultValue = \"ALL FILMS\") String filter)",
+              "description": "Displays film details.",
+              "complexity": null,
+              "source_start_end": [
+                93,
+                114
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "summary": "Test class for film services.",
+      "language": "java",
+      "classes": [
+        {
+          "name": "MockTests",
+          "description": "Test class for film services.",
+          "methods": [
+            {
+              "name": "testFilmByDescription",
+              "signature": "public void testFilmByDescription()",
+              "description": "Tests film by description.",
+              "complexity": null,
+              "source_start_end": [
+                187,
+                193
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "summary": "Entity class for film text.",
+      "language": "java",
+      "classes": [
+        {
+          "name": "FilmText",
+          "description": "Entity class for film text.",
+          "methods": [
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "description": "Returns the hash code of the film text.",
+              "complexity": null,
+              "source_start_end": [
+                54,
+                55
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "file_metrics": null,
+  "noteworthy": [],
+  "top_level_notes": {
+    "key_components": "FilmService, FilmController, MockTests, FilmText",
+    "potential_issues": null,
+    "next_actions": null
+  }
+}

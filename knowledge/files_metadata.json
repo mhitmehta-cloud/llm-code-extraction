@@ -1,0 +1,312 @@
+{
+  "repo_root": "C:\\Users\\Mehak\\repo_analysis\\workdir\\SakilaProject",
+  "file_count": 51,
+  "files": [
+    {
+      "path": ".mvn\\wrapper\\maven-wrapper.properties",
+      "language": "Other",
+      "size_bytes": 220,
+      "lines": 2
+    },
+    {
+      "path": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "language": "Java",
+      "size_bytes": 5069,
+      "lines": 118
+    },
+    {
+      "path": "chunks.json",
+      "language": "JSON",
+      "size_bytes": 121844,
+      "lines": 2396
+    },
+    {
+      "path": "extracted_knowledge.json",
+      "language": "JSON",
+      "size_bytes": 4805,
+      "lines": 148
+    },
+    {
+      "path": "files_metadata.json",
+      "language": "JSON",
+      "size_bytes": 9466,
+      "lines": 312
+    },
+    {
+      "path": "id_map.json",
+      "language": "JSON",
+      "size_bytes": 67023,
+      "lines": 2130
+    },
+    {
+      "path": "parsed_structure.json",
+      "language": "JSON",
+      "size_bytes": 76017,
+      "lines": 2372
+    },
+    {
+      "path": "pom.xml",
+      "language": "XML",
+      "size_bytes": 4737,
+      "lines": 143
+    },
+    {
+      "path": "README.md",
+      "language": "Markdown",
+      "size_bytes": 7167,
+      "lines": 125
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "language": "Java",
+      "size_bytes": 2583,
+      "lines": 61
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "language": "Java",
+      "size_bytes": 1543,
+      "lines": 40
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "language": "Java",
+      "size_bytes": 4725,
+      "lines": 103
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "language": "Java",
+      "size_bytes": 5523,
+      "lines": 137
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "language": "Java",
+      "size_bytes": 526,
+      "lines": 24
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "language": "Java",
+      "size_bytes": 1658,
+      "lines": 37
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "language": "Java",
+      "size_bytes": 1731,
+      "lines": 71
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "language": "Java",
+      "size_bytes": 1421,
+      "lines": 59
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "language": "Java",
+      "size_bytes": 2745,
+      "lines": 108
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "language": "Java",
+      "size_bytes": 4189,
+      "lines": 157
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "language": "Java",
+      "size_bytes": 1453,
+      "lines": 60
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "language": "Java",
+      "size_bytes": 1064,
+      "lines": 45
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "language": "Java",
+      "size_bytes": 1489,
+      "lines": 60
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "language": "Java",
+      "size_bytes": 1102,
+      "lines": 45
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "language": "Java",
+      "size_bytes": 1376,
+      "lines": 57
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "language": "Java",
+      "size_bytes": 1340,
+      "lines": 55
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "language": "Java",
+      "size_bytes": 786,
+      "lines": 37
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "language": "Java",
+      "size_bytes": 2673,
+      "lines": 106
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "language": "Java",
+      "size_bytes": 3354,
+      "lines": 135
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\ActorRepository.java",
+      "language": "Java",
+      "size_bytes": 654,
+      "lines": 15
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CategoryRepository.java",
+      "language": "Java",
+      "size_bytes": 356,
+      "lines": 10
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CustomerRepository.java",
+      "language": "Java",
+      "size_bytes": 1533,
+      "lines": 36
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\FilmRepository.java",
+      "language": "Java",
+      "size_bytes": 1538,
+      "lines": 33
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\InventoryRepository.java",
+      "language": "Java",
+      "size_bytes": 1088,
+      "lines": 26
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\RentalRepository.java",
+      "language": "Java",
+      "size_bytes": 636,
+      "lines": 16
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\StaffRepository.java",
+      "language": "Java",
+      "size_bytes": 612,
+      "lines": 15
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplication.java",
+      "language": "Java",
+      "size_bytes": 370,
+      "lines": 13
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\FailureHandler.java",
+      "language": "Java",
+      "size_bytes": 767,
+      "lines": 20
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\MvcConfig.java",
+      "language": "Java",
+      "size_bytes": 716,
+      "lines": 16
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "language": "Java",
+      "size_bytes": 1905,
+      "lines": 44
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\UserDetailsServiceImpl.java",
+      "language": "Java",
+      "size_bytes": 1943,
+      "lines": 45
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "language": "Java",
+      "size_bytes": 3204,
+      "lines": 79
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "language": "Java",
+      "size_bytes": 1324,
+      "lines": 44
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "language": "Java",
+      "size_bytes": 747,
+      "lines": 26
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "language": "Java",
+      "size_bytes": 1538,
+      "lines": 49
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "language": "Java",
+      "size_bytes": 1515,
+      "lines": 56
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "language": "Java",
+      "size_bytes": 1086,
+      "lines": 36
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "language": "Java",
+      "size_bytes": 1223,
+      "lines": 35
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "language": "Java",
+      "size_bytes": 706,
+      "lines": 24
+    },
+    {
+      "path": "src\\main\\resources\\application.properties",
+      "language": "Other",
+      "size_bytes": 268,
+      "lines": 7
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "language": "Java",
+      "size_bytes": 15492,
+      "lines": 409
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "language": "Java",
+      "size_bytes": 897,
+      "lines": 32
+    }
+  ]
+}

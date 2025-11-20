@@ -1,0 +1,2372 @@
+{
+  "repo": "C:\\Users\\Mehak\\repo_analysis\\workdir\\SakilaProject",
+  "files_parsed": 42,
+  "entries": [
+    {
+      "path": ".mvn\\wrapper\\MavenWrapperDownloader.java",
+      "classes": [
+        {
+          "name": "MavenWrapperDownloader",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "main",
+              "signature": "static public void main(String args)",
+              "start_line": 49,
+              "end_line": 87,
+              "comment": null
+            },
+            {
+              "name": "downloadFileFromURL",
+              "signature": "static private void downloadFileFromURL(String urlString, File destination)",
+              "start_line": 98,
+              "end_line": 115,
+              "comment": null
+            }
+          ],
+          "decl_line": 22
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\ActorController.java",
+      "classes": [
+        {
+          "name": "ActorController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getActors",
+              "signature": "public String getActors(ModelMap modelMap, String firstNameFilter, String lastNameFilter)",
+              "start_line": 27,
+              "end_line": 42,
+              "comment": null
+            },
+            {
+              "name": "getActorFilmDetails",
+              "signature": "public String getActorFilmDetails(ModelMap modelMap, Integer id)",
+              "start_line": 46,
+              "end_line": 50,
+              "comment": null
+            },
+            {
+              "name": "findActorById",
+              "signature": "public Actor findActorById(Integer id)",
+              "start_line": 53,
+              "end_line": 54,
+              "comment": null
+            },
+            {
+              "name": "getActorFullNameFromID",
+              "signature": "public String getActorFullNameFromID(Integer id)",
+              "start_line": 57,
+              "end_line": 59,
+              "comment": null
+            }
+          ],
+          "decl_line": 15
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CategoryController.java",
+      "classes": [
+        {
+          "name": "CategoryController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getCategories",
+              "signature": "public String getCategories(ModelMap modelMap)",
+              "start_line": 24,
+              "end_line": 26,
+              "comment": null
+            },
+            {
+              "name": "getCategoryDetails",
+              "signature": "public String getCategoryDetails(ModelMap modelMap, Integer id)",
+              "start_line": 30,
+              "end_line": 34,
+              "comment": null
+            },
+            {
+              "name": "getCategoryById",
+              "signature": "public Category getCategoryById(Integer id)",
+              "start_line": 36,
+              "end_line": 37,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\CustomerController.java",
+      "classes": [
+        {
+          "name": "CustomerController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "currentUser",
+              "signature": "public String currentUser(ModelMap modelMap, HttpServletRequest request)",
+              "start_line": 42,
+              "end_line": 58,
+              "comment": null
+            },
+            {
+              "name": "getCustomers",
+              "signature": "public String getCustomers(ModelMap modelMap, String firstNameFilter, String lastNameFilter)",
+              "start_line": 62,
+              "end_line": 78,
+              "comment": null
+            },
+            {
+              "name": "showUsersRentalHistory",
+              "signature": "public String showUsersRentalHistory(ModelMap modelMap, int id)",
+              "start_line": 83,
+              "end_line": 99,
+              "comment": null
+            }
+          ],
+          "decl_line": 26
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\FilmController.java",
+      "classes": [
+        {
+          "name": "FilmController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getFilms",
+              "signature": "public String getFilms(ModelMap modelMap, String filter)",
+              "start_line": 50,
+              "end_line": 62,
+              "comment": null
+            },
+            {
+              "name": "getFilmDetails",
+              "signature": "public String getFilmDetails(ModelMap modelMap, Integer id)",
+              "start_line": 66,
+              "end_line": 71,
+              "comment": null
+            },
+            {
+              "name": "rentFilm",
+              "signature": "public String rentFilm(ModelMap modelMap, Principal principal, int filmid)",
+              "start_line": 75,
+              "end_line": 89,
+              "comment": null
+            },
+            {
+              "name": "getFilmDetails",
+              "signature": "public String getFilmDetails(ModelMap modelMap, String filter)",
+              "start_line": 93,
+              "end_line": 114,
+              "comment": null
+            },
+            {
+              "name": "showEditProductPage",
+              "signature": "public ModelAndView showEditProductPage(int id)",
+              "start_line": 118,
+              "end_line": 123,
+              "comment": null
+            },
+            {
+              "name": "deleteProduct",
+              "signature": "public String deleteProduct(int id)",
+              "start_line": 127,
+              "end_line": 129,
+              "comment": null
+            },
+            {
+              "name": "findFilmByID",
+              "signature": "public Film findFilmByID(Integer id)",
+              "start_line": 133,
+              "end_line": 134,
+              "comment": null
+            }
+          ],
+          "decl_line": 34
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\MainController.java",
+      "classes": [
+        {
+          "name": "MainController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "home",
+              "signature": "public String home()",
+              "start_line": 10,
+              "end_line": 11,
+              "comment": null
+            },
+            {
+              "name": "login",
+              "signature": "public String login()",
+              "start_line": 15,
+              "end_line": 16,
+              "comment": null
+            },
+            {
+              "name": "account",
+              "signature": "public String account()",
+              "start_line": 20,
+              "end_line": 21,
+              "comment": null
+            }
+          ],
+          "decl_line": 7
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\controller\\StaffController.java",
+      "classes": [
+        {
+          "name": "StaffController",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "currentUser",
+              "signature": "public String currentUser(ModelMap modelMap, HttpServletRequest request)",
+              "start_line": 27,
+              "end_line": 35,
+              "comment": null
+            }
+          ],
+          "decl_line": 15
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Actor.java",
+      "classes": [
+        {
+          "name": "Actor",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getActorId",
+              "signature": "public int getActorId()",
+              "start_line": 17,
+              "end_line": 18,
+              "comment": null
+            },
+            {
+              "name": "setActorId",
+              "signature": "public void setActorId(int actorId)",
+              "start_line": 21,
+              "end_line": 22,
+              "comment": null
+            },
+            {
+              "name": "getFirstName",
+              "signature": "public String getFirstName()",
+              "start_line": 27,
+              "end_line": 28,
+              "comment": null
+            },
+            {
+              "name": "setFirstName",
+              "signature": "public void setFirstName(String firstName)",
+              "start_line": 31,
+              "end_line": 32,
+              "comment": null
+            },
+            {
+              "name": "getLastName",
+              "signature": "public String getLastName()",
+              "start_line": 37,
+              "end_line": 38,
+              "comment": null
+            },
+            {
+              "name": "setLastName",
+              "signature": "public void setLastName(String lastName)",
+              "start_line": 41,
+              "end_line": 42,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 47,
+              "end_line": 48,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 51,
+              "end_line": 52,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 56,
+              "end_line": 60,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 67,
+              "end_line": 68,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Category.java",
+      "classes": [
+        {
+          "name": "Category",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getCategoryId",
+              "signature": "public int getCategoryId()",
+              "start_line": 16,
+              "end_line": 17,
+              "comment": null
+            },
+            {
+              "name": "setCategoryId",
+              "signature": "public void setCategoryId(int categoryId)",
+              "start_line": 20,
+              "end_line": 21,
+              "comment": null
+            },
+            {
+              "name": "getName",
+              "signature": "public String getName()",
+              "start_line": 26,
+              "end_line": 27,
+              "comment": null
+            },
+            {
+              "name": "setName",
+              "signature": "public void setName(String name)",
+              "start_line": 30,
+              "end_line": 31,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 36,
+              "end_line": 37,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 40,
+              "end_line": 41,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 45,
+              "end_line": 49,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 55,
+              "end_line": 56,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Customer.java",
+      "classes": [
+        {
+          "name": "Customer",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getCustomerId",
+              "signature": "public int getCustomerId()",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "setCustomerId",
+              "signature": "public void setCustomerId(int customerId)",
+              "start_line": 26,
+              "end_line": 27,
+              "comment": null
+            },
+            {
+              "name": "getFirstName",
+              "signature": "public String getFirstName()",
+              "start_line": 32,
+              "end_line": 33,
+              "comment": null
+            },
+            {
+              "name": "setFirstName",
+              "signature": "public void setFirstName(String firstName)",
+              "start_line": 36,
+              "end_line": 37,
+              "comment": null
+            },
+            {
+              "name": "getLastName",
+              "signature": "public String getLastName()",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            },
+            {
+              "name": "setLastName",
+              "signature": "public void setLastName(String lastName)",
+              "start_line": 46,
+              "end_line": 47,
+              "comment": null
+            },
+            {
+              "name": "getEmail",
+              "signature": "public String getEmail()",
+              "start_line": 52,
+              "end_line": 53,
+              "comment": null
+            },
+            {
+              "name": "setEmail",
+              "signature": "public void setEmail(String email)",
+              "start_line": 56,
+              "end_line": 57,
+              "comment": null
+            },
+            {
+              "name": "getActive",
+              "signature": "public byte getActive()",
+              "start_line": 62,
+              "end_line": 63,
+              "comment": null
+            },
+            {
+              "name": "setActive",
+              "signature": "public void setActive(byte active)",
+              "start_line": 66,
+              "end_line": 67,
+              "comment": null
+            },
+            {
+              "name": "getCreateDate",
+              "signature": "public Timestamp getCreateDate()",
+              "start_line": 72,
+              "end_line": 73,
+              "comment": null
+            },
+            {
+              "name": "setCreateDate",
+              "signature": "public void setCreateDate(Timestamp createDate)",
+              "start_line": 76,
+              "end_line": 77,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 82,
+              "end_line": 83,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 86,
+              "end_line": 87,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 91,
+              "end_line": 95,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 105,
+              "end_line": 106,
+              "comment": null
+            }
+          ],
+          "decl_line": 11
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Film.java",
+      "classes": [
+        {
+          "name": "Film",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 27,
+              "end_line": 28,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 31,
+              "end_line": 32,
+              "comment": null
+            },
+            {
+              "name": "getTitle",
+              "signature": "public String getTitle()",
+              "start_line": 37,
+              "end_line": 38,
+              "comment": null
+            },
+            {
+              "name": "setTitle",
+              "signature": "public void setTitle(String title)",
+              "start_line": 41,
+              "end_line": 42,
+              "comment": null
+            },
+            {
+              "name": "getDescription",
+              "signature": "public String getDescription()",
+              "start_line": 47,
+              "end_line": 48,
+              "comment": null
+            },
+            {
+              "name": "setDescription",
+              "signature": "public void setDescription(String description)",
+              "start_line": 51,
+              "end_line": 52,
+              "comment": null
+            },
+            {
+              "name": "getReleaseYear",
+              "signature": "public int getReleaseYear()",
+              "start_line": 57,
+              "end_line": 58,
+              "comment": null
+            },
+            {
+              "name": "setReleaseYear",
+              "signature": "public void setReleaseYear(int releaseYear)",
+              "start_line": 61,
+              "end_line": 62,
+              "comment": null
+            },
+            {
+              "name": "getRentalDuration",
+              "signature": "public Integer getRentalDuration()",
+              "start_line": 67,
+              "end_line": 68,
+              "comment": null
+            },
+            {
+              "name": "setRentalDuration",
+              "signature": "public void setRentalDuration(Integer rentalDuration)",
+              "start_line": 71,
+              "end_line": 72,
+              "comment": null
+            },
+            {
+              "name": "getRentalRate",
+              "signature": "public BigDecimal getRentalRate()",
+              "start_line": 77,
+              "end_line": 78,
+              "comment": null
+            },
+            {
+              "name": "setRentalRate",
+              "signature": "public void setRentalRate(BigDecimal rentalRate)",
+              "start_line": 81,
+              "end_line": 82,
+              "comment": null
+            },
+            {
+              "name": "getLength",
+              "signature": "public Integer getLength()",
+              "start_line": 87,
+              "end_line": 88,
+              "comment": null
+            },
+            {
+              "name": "setLength",
+              "signature": "public void setLength(Integer length)",
+              "start_line": 91,
+              "end_line": 92,
+              "comment": null
+            },
+            {
+              "name": "getReplacementCost",
+              "signature": "public BigDecimal getReplacementCost()",
+              "start_line": 97,
+              "end_line": 98,
+              "comment": null
+            },
+            {
+              "name": "setReplacementCost",
+              "signature": "public void setReplacementCost(BigDecimal replacementCost)",
+              "start_line": 101,
+              "end_line": 102,
+              "comment": null
+            },
+            {
+              "name": "getRating",
+              "signature": "public String getRating()",
+              "start_line": 107,
+              "end_line": 108,
+              "comment": null
+            },
+            {
+              "name": "setRating",
+              "signature": "public void setRating(String rating)",
+              "start_line": 111,
+              "end_line": 112,
+              "comment": null
+            },
+            {
+              "name": "getSpecialFeatures",
+              "signature": "public String getSpecialFeatures()",
+              "start_line": 117,
+              "end_line": 118,
+              "comment": null
+            },
+            {
+              "name": "setSpecialFeatures",
+              "signature": "public void setSpecialFeatures(String specialFeatures)",
+              "start_line": 121,
+              "end_line": 122,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 127,
+              "end_line": 128,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 131,
+              "end_line": 132,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 136,
+              "end_line": 140,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 154,
+              "end_line": 155,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActor.java",
+      "classes": [
+        {
+          "name": "FilmActor",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getActorId",
+              "signature": "public int getActorId()",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "setActorId",
+              "signature": "public void setActorId(int actorId)",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 32,
+              "end_line": 33,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 38,
+              "end_line": 39,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 47,
+              "end_line": 51,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 57,
+              "end_line": 58,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmActorPK.java",
+      "classes": [
+        {
+          "name": "FilmActorPK",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getActorId",
+              "signature": "public Integer getActorId()",
+              "start_line": 14,
+              "end_line": 15,
+              "comment": null
+            },
+            {
+              "name": "setActorId",
+              "signature": "public void setActorId(int actorId)",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 24,
+              "end_line": 25,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 33,
+              "end_line": 37,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategory.java",
+      "classes": [
+        {
+          "name": "FilmCategory",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(Integer filmId)",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "getCategoryId",
+              "signature": "public int getCategoryId()",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "setCategoryId",
+              "signature": "public void setCategoryId(Integer categoryId)",
+              "start_line": 32,
+              "end_line": 33,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 38,
+              "end_line": 39,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 47,
+              "end_line": 51,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 57,
+              "end_line": 58,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmCategoryPK.java",
+      "classes": [
+        {
+          "name": "FilmCategoryPK",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 14,
+              "end_line": 15,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getCategoryId",
+              "signature": "public int getCategoryId()",
+              "start_line": 24,
+              "end_line": 25,
+              "comment": null
+            },
+            {
+              "name": "setCategoryId",
+              "signature": "public void setCategoryId(int categoryId)",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 33,
+              "end_line": 37,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\FilmText.java",
+      "classes": [
+        {
+          "name": "FilmText",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 15,
+              "end_line": 16,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 19,
+              "end_line": 20,
+              "comment": null
+            },
+            {
+              "name": "getTitle",
+              "signature": "public String getTitle()",
+              "start_line": 25,
+              "end_line": 26,
+              "comment": null
+            },
+            {
+              "name": "setTitle",
+              "signature": "public void setTitle(String title)",
+              "start_line": 29,
+              "end_line": 30,
+              "comment": null
+            },
+            {
+              "name": "getDescription",
+              "signature": "public String getDescription()",
+              "start_line": 35,
+              "end_line": 36,
+              "comment": null
+            },
+            {
+              "name": "setDescription",
+              "signature": "public void setDescription(String description)",
+              "start_line": 39,
+              "end_line": 40,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 44,
+              "end_line": 48,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 54,
+              "end_line": 55,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Inventory.java",
+      "classes": [
+        {
+          "name": "Inventory",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getInventoryId",
+              "signature": "public int getInventoryId()",
+              "start_line": 15,
+              "end_line": 16,
+              "comment": null
+            },
+            {
+              "name": "setInventoryId",
+              "signature": "public void setInventoryId(int inventoryId)",
+              "start_line": 19,
+              "end_line": 20,
+              "comment": null
+            },
+            {
+              "name": "getFilmId",
+              "signature": "public int getFilmId()",
+              "start_line": 24,
+              "end_line": 25,
+              "comment": null
+            },
+            {
+              "name": "setFilmId",
+              "signature": "public void setFilmId(int filmId)",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 34,
+              "end_line": 35,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 38,
+              "end_line": 39,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 43,
+              "end_line": 47,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 52,
+              "end_line": 53,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Order.java",
+      "classes": [
+        {
+          "name": "Order",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getCustomer",
+              "signature": "public Customer getCustomer()",
+              "start_line": 14,
+              "end_line": 15,
+              "comment": null
+            },
+            {
+              "name": "setCustomer",
+              "signature": "public void setCustomer(Customer customer)",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getFilm",
+              "signature": "public Film getFilm()",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "setFilm",
+              "signature": "public void setFilm(Film film)",
+              "start_line": 26,
+              "end_line": 27,
+              "comment": null
+            },
+            {
+              "name": "getRental",
+              "signature": "public Rental getRental()",
+              "start_line": 30,
+              "end_line": 31,
+              "comment": null
+            },
+            {
+              "name": "setRental",
+              "signature": "public void setRental(Rental rental)",
+              "start_line": 34,
+              "end_line": 35,
+              "comment": null
+            }
+          ],
+          "decl_line": 3
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Rental.java",
+      "classes": [
+        {
+          "name": "Rental",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getRentalId",
+              "signature": "public int getRentalId()",
+              "start_line": 19,
+              "end_line": 20,
+              "comment": null
+            },
+            {
+              "name": "setRentalId",
+              "signature": "public void setRentalId(int rentalId)",
+              "start_line": 23,
+              "end_line": 24,
+              "comment": null
+            },
+            {
+              "name": "getRentalDate",
+              "signature": "public Timestamp getRentalDate()",
+              "start_line": 29,
+              "end_line": 30,
+              "comment": null
+            },
+            {
+              "name": "setRentalDate",
+              "signature": "public void setRentalDate(Timestamp rentalDate)",
+              "start_line": 33,
+              "end_line": 34,
+              "comment": null
+            },
+            {
+              "name": "getInventoryId",
+              "signature": "public int getInventoryId()",
+              "start_line": 40,
+              "end_line": 41,
+              "comment": null
+            },
+            {
+              "name": "setInventoryId",
+              "signature": "public void setInventoryId(int inventoryId)",
+              "start_line": 44,
+              "end_line": 45,
+              "comment": null
+            },
+            {
+              "name": "getCustomerId",
+              "signature": "public int getCustomerId()",
+              "start_line": 50,
+              "end_line": 51,
+              "comment": null
+            },
+            {
+              "name": "setCustomerId",
+              "signature": "public void setCustomerId(int customerId)",
+              "start_line": 54,
+              "end_line": 55,
+              "comment": null
+            },
+            {
+              "name": "getReturnDate",
+              "signature": "public Timestamp getReturnDate()",
+              "start_line": 60,
+              "end_line": 61,
+              "comment": null
+            },
+            {
+              "name": "setReturnDate",
+              "signature": "public void setReturnDate(Timestamp returnDate)",
+              "start_line": 64,
+              "end_line": 65,
+              "comment": null
+            },
+            {
+              "name": "getStaffId",
+              "signature": "public int getStaffId()",
+              "start_line": 70,
+              "end_line": 71,
+              "comment": null
+            },
+            {
+              "name": "setStaffId",
+              "signature": "public void setStaffId(int staffId)",
+              "start_line": 74,
+              "end_line": 75,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 80,
+              "end_line": 81,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 84,
+              "end_line": 85,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 89,
+              "end_line": 93,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 103,
+              "end_line": 104,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\entities\\Staff.java",
+      "classes": [
+        {
+          "name": "Staff",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getStaffId",
+              "signature": "public int getStaffId()",
+              "start_line": 25,
+              "end_line": 26,
+              "comment": null
+            },
+            {
+              "name": "setStaffId",
+              "signature": "public void setStaffId(int staffId)",
+              "start_line": 29,
+              "end_line": 30,
+              "comment": null
+            },
+            {
+              "name": "getFirstName",
+              "signature": "public String getFirstName()",
+              "start_line": 35,
+              "end_line": 36,
+              "comment": null
+            },
+            {
+              "name": "setFirstName",
+              "signature": "public void setFirstName(String firstName)",
+              "start_line": 39,
+              "end_line": 40,
+              "comment": null
+            },
+            {
+              "name": "getLastName",
+              "signature": "public String getLastName()",
+              "start_line": 45,
+              "end_line": 46,
+              "comment": null
+            },
+            {
+              "name": "setLastName",
+              "signature": "public void setLastName(String lastName)",
+              "start_line": 49,
+              "end_line": 50,
+              "comment": null
+            },
+            {
+              "name": "getPicture",
+              "signature": "public byte getPicture()",
+              "start_line": 55,
+              "end_line": 56,
+              "comment": null
+            },
+            {
+              "name": "setPicture",
+              "signature": "public void setPicture(byte picture)",
+              "start_line": 59,
+              "end_line": 60,
+              "comment": null
+            },
+            {
+              "name": "getEmail",
+              "signature": "public String getEmail()",
+              "start_line": 65,
+              "end_line": 66,
+              "comment": null
+            },
+            {
+              "name": "setEmail",
+              "signature": "public void setEmail(String email)",
+              "start_line": 69,
+              "end_line": 70,
+              "comment": null
+            },
+            {
+              "name": "getActive",
+              "signature": "public byte getActive()",
+              "start_line": 75,
+              "end_line": 76,
+              "comment": null
+            },
+            {
+              "name": "setActive",
+              "signature": "public void setActive(byte active)",
+              "start_line": 79,
+              "end_line": 80,
+              "comment": null
+            },
+            {
+              "name": "getUsername",
+              "signature": "public String getUsername()",
+              "start_line": 85,
+              "end_line": 86,
+              "comment": null
+            },
+            {
+              "name": "setUsername",
+              "signature": "public void setUsername(String username)",
+              "start_line": 89,
+              "end_line": 90,
+              "comment": null
+            },
+            {
+              "name": "getPassword",
+              "signature": "public String getPassword()",
+              "start_line": 95,
+              "end_line": 96,
+              "comment": null
+            },
+            {
+              "name": "setPassword",
+              "signature": "public void setPassword(String password)",
+              "start_line": 99,
+              "end_line": 100,
+              "comment": null
+            },
+            {
+              "name": "getLastUpdate",
+              "signature": "public Timestamp getLastUpdate()",
+              "start_line": 105,
+              "end_line": 106,
+              "comment": null
+            },
+            {
+              "name": "setLastUpdate",
+              "signature": "public void setLastUpdate(Timestamp lastUpdate)",
+              "start_line": 109,
+              "end_line": 110,
+              "comment": null
+            },
+            {
+              "name": "equals",
+              "signature": "public boolean equals(Object o)",
+              "start_line": 114,
+              "end_line": 118,
+              "comment": null
+            },
+            {
+              "name": "hashCode",
+              "signature": "public int hashCode()",
+              "start_line": 130,
+              "end_line": 133,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\ActorRepository.java",
+      "classes": [
+        {
+          "name": "ActorRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "findActorsByFirstNameAndLastName",
+              "signature": "List findActorsByFirstNameAndLastName(String firstName, String lastName)",
+              "start_line": 11,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "findActorsByFirstName",
+              "signature": "List findActorsByFirstName(String firstName)",
+              "start_line": 12,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "findActorsByLastName",
+              "signature": "List findActorsByLastName(String lastName)",
+              "start_line": 13,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getActorByActorId",
+              "signature": "Actor getActorByActorId(Integer id)",
+              "start_line": 14,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CategoryRepository.java",
+      "classes": [
+        {
+          "name": "CategoryRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getCategoryByCategoryId",
+              "signature": "Category getCategoryByCategoryId(Integer id)",
+              "start_line": 9,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 8
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\CustomerRepository.java",
+      "classes": [
+        {
+          "name": "CustomerRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getCustomerByCredentials",
+              "signature": "Customer getCustomerByCredentials(String username, Integer password)",
+              "start_line": 12,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomerByUsername",
+              "signature": "Customer getCustomerByUsername(String username)",
+              "start_line": 16,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByFirstName",
+              "signature": "List getCustomersByFirstName(String firstName)",
+              "start_line": 20,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByLastName",
+              "signature": "List getCustomersByLastName(String lastName)",
+              "start_line": 24,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByFullName",
+              "signature": "List getCustomersByFullName(String firstName, String lastName)",
+              "start_line": 28,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomerByCustomerId",
+              "signature": "Customer getCustomerByCustomerId(Integer id)",
+              "start_line": 30,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomerByEmail",
+              "signature": "Customer getCustomerByEmail(String email)",
+              "start_line": 31,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getCustomerCount",
+              "signature": "Integer getCustomerCount()",
+              "start_line": 35,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\FilmRepository.java",
+      "classes": [
+        {
+          "name": "FilmRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getAvailableFilmCount",
+              "signature": "Integer getAvailableFilmCount(Integer id)",
+              "start_line": 16,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getAvailableFilms",
+              "signature": "List getAvailableFilms()",
+              "start_line": 20,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getAllFilmsByCategory",
+              "signature": "List getAllFilmsByCategory(Integer categoryId)",
+              "start_line": 24,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getAllFilmsByActor",
+              "signature": "List getAllFilmsByActor(Integer actorId)",
+              "start_line": 28,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "findByTitle",
+              "signature": "List findByTitle(String title)",
+              "start_line": 30,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getFilmByFilmId",
+              "signature": "Film getFilmByFilmId(Integer id)",
+              "start_line": 31,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\InventoryRepository.java",
+      "classes": [
+        {
+          "name": "InventoryRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getInventoriesByInventoryId",
+              "signature": "Inventory getInventoriesByInventoryId(Integer inventoryId)",
+              "start_line": 15,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "deleteInventoryByInventoryId",
+              "signature": "void deleteInventoryByInventoryId(Integer id)",
+              "start_line": 20,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getInventoryCount",
+              "signature": "Integer getInventoryCount()",
+              "start_line": 24,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\RentalRepository.java",
+      "classes": [
+        {
+          "name": "RentalRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getRentalByRentalId",
+              "signature": "Rental getRentalByRentalId(Integer id)",
+              "start_line": 10,
+              "end_line": null,
+              "comment": null
+            },
+            {
+              "name": "getRentalByCustomerId",
+              "signature": "List getRentalByCustomerId(Integer customerId)",
+              "start_line": 14,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\respositories\\StaffRepository.java",
+      "classes": [
+        {
+          "name": "StaffRepository",
+          "type": "InterfaceDeclaration",
+          "methods": [
+            {
+              "name": "getStaffByUsername",
+              "signature": "Staff getStaffByUsername(String username)",
+              "start_line": 13,
+              "end_line": null,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplication.java",
+      "classes": [
+        {
+          "name": "SakilaProjectApplication",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "main",
+              "signature": "static public void main(String args)",
+              "start_line": 9,
+              "end_line": 10,
+              "comment": null
+            }
+          ],
+          "decl_line": 7
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\FailureHandler.java",
+      "classes": [
+        {
+          "name": "FailureHandler",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "handle",
+              "signature": "public void handle(HttpServletRequest request, HttpServletResponse response, AccessDeniedException e)",
+              "start_line": 17,
+              "end_line": 18,
+              "comment": null
+            }
+          ],
+          "decl_line": 14
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\MvcConfig.java",
+      "classes": [
+        {
+          "name": "MvcConfig",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "addViewControllers",
+              "signature": "public void addViewControllers(ViewControllerRegistry registry)",
+              "start_line": 10,
+              "end_line": 13,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\SuccessHandler.java",
+      "classes": [
+        {
+          "name": "SuccessHandler",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "onAuthenticationSuccess",
+              "signature": "public void onAuthenticationSuccess(HttpServletRequest request, HttpServletResponse response, Authentication authentication)",
+              "start_line": 22,
+              "end_line": 24,
+              "comment": null
+            }
+          ],
+          "decl_line": 17
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\UserDetailsServiceImpl.java",
+      "classes": [
+        {
+          "name": "UserDetailsServiceImpl",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "loadUserByUsername",
+              "signature": "public UserDetails loadUserByUsername(String anyUsername)",
+              "start_line": 25,
+              "end_line": 31,
+              "comment": null
+            }
+          ],
+          "decl_line": 16
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\securingweb\\WebSecurityConfig.java",
+      "classes": [
+        {
+          "name": "WebSecurityConfig",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "configure",
+              "signature": "protected void configure(HttpSecurity http)",
+              "start_line": 29,
+              "end_line": 30,
+              "comment": null
+            },
+            {
+              "name": "userDetailsService",
+              "signature": "public UserDetailsService userDetailsService()",
+              "start_line": 58,
+              "end_line": 59,
+              "comment": null
+            },
+            {
+              "name": "passwordEncoder",
+              "signature": "public PasswordEncoder passwordEncoder()",
+              "start_line": 63,
+              "end_line": 64,
+              "comment": null
+            },
+            {
+              "name": "authenticationProvider",
+              "signature": "public DaoAuthenticationProvider authenticationProvider()",
+              "start_line": 68,
+              "end_line": 72,
+              "comment": null
+            },
+            {
+              "name": "configure",
+              "signature": "protected void configure(AuthenticationManagerBuilder auth)",
+              "start_line": 76,
+              "end_line": 77,
+              "comment": null
+            }
+          ],
+          "decl_line": 17
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\ActorService.java",
+      "classes": [
+        {
+          "name": "ActorService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllActors",
+              "signature": "public List getAllActors()",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getActorByID",
+              "signature": "public Actor getActorByID(int id)",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "getActorsByFullName",
+              "signature": "public List getActorsByFullName(String firstName, String lastName)",
+              "start_line": 26,
+              "end_line": 27,
+              "comment": null
+            },
+            {
+              "name": "getActorsByFirstName",
+              "signature": "public List getActorsByFirstName(String firstName)",
+              "start_line": 30,
+              "end_line": 31,
+              "comment": null
+            },
+            {
+              "name": "getActorsByLastName",
+              "signature": "public List getActorsByLastName(String lastName)",
+              "start_line": 34,
+              "end_line": 35,
+              "comment": null
+            },
+            {
+              "name": "getActorFullNameFromID",
+              "signature": "public String getActorFullNameFromID(Integer id)",
+              "start_line": 38,
+              "end_line": 40,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CategoryService.java",
+      "classes": [
+        {
+          "name": "CategoryService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllCategories",
+              "signature": "public List getAllCategories()",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getByCategoryId",
+              "signature": "public Category getByCategoryId(Integer id)",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\CustomerService.java",
+      "classes": [
+        {
+          "name": "CustomerService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllCustomers",
+              "signature": "public List getAllCustomers()",
+              "start_line": 18,
+              "end_line": 19,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByFirstName",
+              "signature": "public List getCustomersByFirstName(String firstName)",
+              "start_line": 22,
+              "end_line": 23,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByLastName",
+              "signature": "public List getCustomersByLastName(String lastName)",
+              "start_line": 26,
+              "end_line": 27,
+              "comment": null
+            },
+            {
+              "name": "getCustomersByFullName",
+              "signature": "public List getCustomersByFullName(String firstName, String lastName)",
+              "start_line": 30,
+              "end_line": 31,
+              "comment": null
+            },
+            {
+              "name": "getCustomerByID",
+              "signature": "public Customer getCustomerByID(int id)",
+              "start_line": 34,
+              "end_line": 35,
+              "comment": null
+            },
+            {
+              "name": "getCustomerByEmail",
+              "signature": "public Customer getCustomerByEmail(String email)",
+              "start_line": 38,
+              "end_line": 39,
+              "comment": null
+            },
+            {
+              "name": "save",
+              "signature": "public void save(Customer customer)",
+              "start_line": 42,
+              "end_line": 43,
+              "comment": null
+            },
+            {
+              "name": "getCustomerCount",
+              "signature": "public Integer getCustomerCount()",
+              "start_line": 46,
+              "end_line": 47,
+              "comment": null
+            }
+          ],
+          "decl_line": 11
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\FilmService.java",
+      "classes": [
+        {
+          "name": "FilmService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllFilms",
+              "signature": "public List getAllFilms()",
+              "start_line": 20,
+              "end_line": 21,
+              "comment": null
+            },
+            {
+              "name": "getFilmByID",
+              "signature": "public Film getFilmByID(int id)",
+              "start_line": 24,
+              "end_line": 25,
+              "comment": null
+            },
+            {
+              "name": "getFilmsByTitle",
+              "signature": "public List getFilmsByTitle(String title)",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "getAvailableFilms",
+              "signature": "public List getAvailableFilms()",
+              "start_line": 32,
+              "end_line": 33,
+              "comment": null
+            },
+            {
+              "name": "getAvailableFilmCount",
+              "signature": "public Integer getAvailableFilmCount(Integer id)",
+              "start_line": 36,
+              "end_line": 37,
+              "comment": null
+            },
+            {
+              "name": "getFilmsByCategory",
+              "signature": "public List getFilmsByCategory(Integer id)",
+              "start_line": 40,
+              "end_line": 41,
+              "comment": null
+            },
+            {
+              "name": "getFilmsByActor",
+              "signature": "public List getFilmsByActor(Integer id)",
+              "start_line": 44,
+              "end_line": 45,
+              "comment": null
+            },
+            {
+              "name": "save",
+              "signature": "public void save(Film film)",
+              "start_line": 48,
+              "end_line": 49,
+              "comment": null
+            },
+            {
+              "name": "deleteFilmById",
+              "signature": "public void deleteFilmById(int id)",
+              "start_line": 52,
+              "end_line": 53,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\InventoryService.java",
+      "classes": [
+        {
+          "name": "InventoryService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllInventory",
+              "signature": "public List getAllInventory()",
+              "start_line": 19,
+              "end_line": 20,
+              "comment": null
+            },
+            {
+              "name": "getInventoriesById",
+              "signature": "public Inventory getInventoriesById(Integer id)",
+              "start_line": 23,
+              "end_line": 24,
+              "comment": null
+            },
+            {
+              "name": "deleteInventoryItemById",
+              "signature": "public void deleteInventoryItemById(Integer id)",
+              "start_line": 28,
+              "end_line": 29,
+              "comment": null
+            },
+            {
+              "name": "getInventoryCount",
+              "signature": "public Integer getInventoryCount()",
+              "start_line": 32,
+              "end_line": 33,
+              "comment": null
+            }
+          ],
+          "decl_line": 11
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\RentalService.java",
+      "classes": [
+        {
+          "name": "RentalService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getRentalsByCustomer",
+              "signature": "public List getRentalsByCustomer(Integer id)",
+              "start_line": 20,
+              "end_line": 21,
+              "comment": null
+            },
+            {
+              "name": "addRental",
+              "signature": "public void addRental(int inventoryId, int customerId, Timestamp returnDate)",
+              "start_line": 24,
+              "end_line": 33,
+              "comment": null
+            }
+          ],
+          "decl_line": 12
+        }
+      ]
+    },
+    {
+      "path": "src\\main\\java\\com\\sparta\\engineering72\\sakilaproject\\services\\StaffService.java",
+      "classes": [
+        {
+          "name": "StaffService",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "getAllStaff",
+              "signature": "public List getAllStaff()",
+              "start_line": 17,
+              "end_line": 18,
+              "comment": null
+            },
+            {
+              "name": "getStaffByUsername",
+              "signature": "public Staff getStaffByUsername(String username)",
+              "start_line": 21,
+              "end_line": 22,
+              "comment": null
+            }
+          ],
+          "decl_line": 10
+        }
+      ]
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\MockTests.java",
+      "classes": [
+        {
+          "name": "MockTests",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "init",
+              "signature": "public void init()",
+              "start_line": 76,
+              "end_line": 77,
+              "comment": null
+            },
+            {
+              "name": "testActorById",
+              "signature": "public void testActorById()",
+              "start_line": 80,
+              "end_line": 86,
+              "comment": null
+            },
+            {
+              "name": "testActorByFirstName",
+              "signature": "public void testActorByFirstName()",
+              "start_line": 90,
+              "end_line": 96,
+              "comment": null
+            },
+            {
+              "name": "testActorByLastName",
+              "signature": "public void testActorByLastName()",
+              "start_line": 100,
+              "end_line": 106,
+              "comment": null
+            },
+            {
+              "name": "testActorByMore",
+              "signature": "public void testActorByMore()",
+              "start_line": 110,
+              "end_line": 118,
+              "comment": null
+            },
+            {
+              "name": "testActorByFullName",
+              "signature": "public void testActorByFullName()",
+              "start_line": 122,
+              "end_line": 131,
+              "comment": null
+            },
+            {
+              "name": "testFilmByID",
+              "signature": "public void testFilmByID()",
+              "start_line": 135,
+              "end_line": 143,
+              "comment": null
+            },
+            {
+              "name": "testFilmByDescritption",
+              "signature": "public void testFilmByDescritption()",
+              "start_line": 147,
+              "end_line": 153,
+              "comment": null
+            },
+            {
+              "name": "testFilmByRating",
+              "signature": "public void testFilmByRating()",
+              "start_line": 157,
+              "end_line": 163,
+              "comment": null
+            },
+            {
+              "name": "testFilmByLength",
+              "signature": "public void testFilmByLength()",
+              "start_line": 167,
+              "end_line": 173,
+              "comment": null
+            },
+            {
+              "name": "testFilmByName",
+              "signature": "public void testFilmByName()",
+              "start_line": 177,
+              "end_line": 183,
+              "comment": null
+            },
+            {
+              "name": "testFilmByDescription",
+              "signature": "public void testFilmByDescription()",
+              "start_line": 187,
+              "end_line": 193,
+              "comment": null
+            },
+            {
+              "name": "testFilms",
+              "signature": "public void testFilms()",
+              "start_line": 198,
+              "end_line": 215,
+              "comment": null
+            },
+            {
+              "name": "testCategoryById",
+              "signature": "public void testCategoryById()",
+              "start_line": 219,
+              "end_line": 224,
+              "comment": null
+            },
+            {
+              "name": "testCategoryByName",
+              "signature": "public void testCategoryByName()",
+              "start_line": 228,
+              "end_line": 234,
+              "comment": null
+            },
+            {
+              "name": "testCustomerById",
+              "signature": "public void testCustomerById()",
+              "start_line": 238,
+              "end_line": 243,
+              "comment": null
+            },
+            {
+              "name": "testCustomer",
+              "signature": "public void testCustomer()",
+              "start_line": 247,
+              "end_line": 261,
+              "comment": null
+            },
+            {
+              "name": "testStaff",
+              "signature": "public void testStaff()",
+              "start_line": 266,
+              "end_line": 285,
+              "comment": null
+            },
+            {
+              "name": "testFilmController",
+              "signature": "public void testFilmController()",
+              "start_line": 290,
+              "end_line": 294,
+              "comment": null
+            },
+            {
+              "name": "testFilmController2",
+              "signature": "public void testFilmController2()",
+              "start_line": 298,
+              "end_line": 302,
+              "comment": null
+            },
+            {
+              "name": "testCategory",
+              "signature": "public void testCategory()",
+              "start_line": 306,
+              "end_line": 310,
+              "comment": null
+            },
+            {
+              "name": "testCategory2",
+              "signature": "public void testCategory2()",
+              "start_line": 314,
+              "end_line": 318,
+              "comment": null
+            },
+            {
+              "name": "testActorController1",
+              "signature": "public void testActorController1()",
+              "start_line": 322,
+              "end_line": 326,
+              "comment": null
+            },
+            {
+              "name": "testCustomerController",
+              "signature": "public void testCustomerController()",
+              "start_line": 330,
+              "end_line": 334,
+              "comment": null
+            },
+            {
+              "name": "testCustomerController2",
+              "signature": "public void testCustomerController2()",
+              "start_line": 339,
+              "end_line": 343,
+              "comment": null
+            },
+            {
+              "name": "testInventory",
+              "signature": "public void testInventory()",
+              "start_line": 347,
+              "end_line": 363,
+              "comment": null
+            },
+            {
+              "name": "testRental",
+              "signature": "public void testRental()",
+              "start_line": 368,
+              "end_line": 394,
+              "comment": null
+            },
+            {
+              "name": "testCategoryByTimeStamp",
+              "signature": "public void testCategoryByTimeStamp()",
+              "start_line": 399,
+              "end_line": 406,
+              "comment": null
+            }
+          ],
+          "decl_line": 26
+        }
+      ]
+    },
+    {
+      "path": "src\\test\\java\\com\\sparta\\engineering72\\sakilaproject\\SakilaProjectApplicationTests.java",
+      "classes": [
+        {
+          "name": "SakilaProjectApplicationTests",
+          "type": "ClassDeclaration",
+          "methods": [
+            {
+              "name": "MainController1",
+              "signature": "public void MainController1()",
+              "start_line": 12,
+              "end_line": 15,
+              "comment": null
+            },
+            {
+              "name": "MainController2",
+              "signature": "public void MainController2()",
+              "start_line": 19,
+              "end_line": 22,
+              "comment": null
+            },
+            {
+              "name": "MainController3",
+              "signature": "public void MainController3()",
+              "start_line": 26,
+              "end_line": 29,
+              "comment": null
+            }
+          ],
+          "decl_line": 9
+        }
+      ]
+    }
+  ]
+}
