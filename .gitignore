@@ -1,0 +1,4 @@
+/workdir
+/.idea
+/.ipynb_checkpoints
+/llm_raw_output.txt

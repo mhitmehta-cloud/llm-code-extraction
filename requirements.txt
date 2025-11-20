@@ -1,0 +1,4 @@
+javalang==0.13.0
+numpy==1.26.4
+sentence-transformers==2.2.2
+jsonschema==4.18.0

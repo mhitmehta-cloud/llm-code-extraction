@@ -1,0 +1,142 @@
+{
+  "repo_reader": {
+    "repo": "https://github.com/janjakovacevic/SakilaProject",
+    "outdir": "./workdir",
+    "exts": [
+      ".java", ".sql", ".xml", ".properties", ".md", ".yml", ".yaml", ".json"
+    ],
+    "outjson": "files_metadata.json"
+  },
+  "parser": {
+    "metadata": "./workdir/SakilaProject/files_metadata.json",
+    "out": "./workdir/SakilaProject/parsed_structure.json",
+    "repo_root": null
+  },
+  "embedder": {
+    "parsed": "./workdir/SakilaProject/parsed_structure.json",
+    "outdir": "./workdir/SakilaProject",
+    "max_chars": 3000,
+    "overlap": 200,
+    "model": "all-MiniLM-L6-v2"
+  },
+  "extractor": {
+    "topk": 8,
+    "model": "llama-3.1-8b-instant",
+    "temperature": 0.0,
+    "max_tokens": 1200,
+    "max_context_chars": 15000,
+    "prompt_header": "You are a code analyst assistant. Given code snippets, produce a JSON object strictly matching the provided schema.\\nOutput MUST be valid JSON only (no extra commentary). If a field is unknown, use empty string or null.\\nJSON schema:\\n{schema}\\n",
+    "prompt_instructions": "Instructions:\\n1) Provide a concise one-paragraph project summary.\\n2) For each referenced file (grouped by path) provide:\\n   - short file responsibility summary,\\n   - classes (name + short description),\\n   - for each method: name, signature (if obvious), short factual description, complexity notes if visible,\\n   - include source_start_end where you can.\\n3) At the end provide top_level_notes: key_components, potential_issues, next_actions.\\nRules:\\n- Do NOT hallucinate. Use only visible information.\\n- Keep descriptions short and factual.\\n",
+    "extraction_schema": {
+      "type": "object",
+      "required": [
+        "repo",
+        "summary",
+        "modules",
+        "top_level_notes"
+      ],
+      "properties": {
+        "repo": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string"
+            },
+            "url": {
+              "type": "string"
+            }
+          }
+        },
+        "summary": {
+          "type": "string"
+        },
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "summary",
+              "classes"
+            ],
+            "properties": {
+              "path": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "language": {
+                "type": "string"
+              },
+              "classes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "methods"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "description": {
+                      "type": "string"
+                    },
+                    "methods": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "required": [
+                          "name",
+                          "signature",
+                          "description"
+                        ],
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "signature": {
+                            "type": "string"
+                          },
+                          "description": {
+                            "type": "string"
+                          },
+                          "complexity": {
+                            "type": [
+                              "null",
+                              "object"
+                            ]
+                          },
+                          "source_start_end": {
+                            "type": [
+                              "null",
+                              "array"
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "file_metrics": {
+                "type": [
+                  "null",
+                  "object"
+                ]
+              },
+              "noteworthy": {
+                "type": "array"
+              }
+            }
+          }
+        },
+        "top_level_notes": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}
